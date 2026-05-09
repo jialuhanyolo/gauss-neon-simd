@@ -1,0 +1,9 @@
+SIMD mode: ARM NEON, 4 floats per vector
+Experiment: vector storage vs 64-byte aligned storage
+n,serial_ms,neon_vector_ms,neon_aligned_ms,speedup_vector,speedup_aligned,check
+128,0.229,0.267,0.195,0.861,1.178,OK
+256,1.812,2.212,1.725,0.819,1.051,OK
+512,18.206,20.986,17.890,0.868,1.018,OK
+1024,161.728,187.992,163.718,0.860,0.988,OK
+
+Authorized users only. All activities may be monitored and reported.

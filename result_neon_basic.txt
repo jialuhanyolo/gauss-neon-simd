@@ -1,0 +1,8 @@
+SIMD mode: ARM NEON, 4 floats per vector
+n,serial_ms,neon_div_ms,neon_elim_ms,neon_full_ms,speedup_full,check
+128,0.686,0.668,0.290,0.284,2.411,OK
+256,5.318,5.479,2.510,2.324,2.289,OK
+512,57.283,58.098,21.333,21.266,2.694,OK
+1024,471.190,487.209,180.737,180.262,2.614,OK
+
+Authorized users only. All activities may be monitored and reported.

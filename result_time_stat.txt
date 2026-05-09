@@ -1,0 +1,11 @@
+[1] 21:27:17 [SUCCESS] master_ubss3
+
+Authorized users only. All activities may be monitored and reported.
+
+Authorized users only. All activities may be monitored and reported.
+[1] 21:27:18 [SUCCESS] master_ubss3
+which: no time in (/usr/local/torque/bin:/usr/local/torque/sbin:/usr/share/Modules/bin:/bin:/usr/bin:/usr/local/sbin:/usr/sbin)
+
+real	0m2.246s
+user	0m2.242s
+sys	0m0.000s

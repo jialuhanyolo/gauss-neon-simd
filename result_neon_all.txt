@@ -1,0 +1,24 @@
+SIMD mode: ARM NEON, 4 floats per vector
+n,serial_ms,neon_div_ms,neon_elim_ms,neon_full_ms,speedup_full,check
+128,0.686,0.668,0.290,0.284,2.411,OK
+256,5.318,5.479,2.510,2.324,2.289,OK
+512,57.283,58.098,21.333,21.266,2.694,OK
+1024,471.190,487.209,180.737,180.262,2.614,OK
+
+Authorized users only. All activities may be monitored and reported.
+SIMD mode: ARM NEON, 4 floats per vector
+n,serial_ms,neon_div_ms,neon_elim_ms,neon_full_ms,speedup_full,check
+128,0.673,0.676,0.284,0.275,2.448,OK
+256,5.349,5.315,2.440,2.305,2.321,OK
+512,57.978,57.987,21.508,20.973,2.764,OK
+1024,462.298,477.533,189.928,189.713,2.437,OK
+
+Authorized users only. All activities may be monitored and reported.
+SIMD mode: ARM NEON, 4 floats per vector
+n,serial_ms,neon_div_ms,neon_elim_ms,neon_full_ms,speedup_full,check
+128,0.684,0.665,0.293,0.289,2.370,OK
+256,5.353,5.315,2.367,2.445,2.189,OK
+512,53.920,56.479,20.481,20.293,2.657,OK
+1024,483.201,465.131,190.222,189.226,2.554,OK
+
+Authorized users only. All activities may be monitored and reported.

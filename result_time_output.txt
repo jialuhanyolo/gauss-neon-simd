@@ -1,0 +1,10 @@
+PATH=/usr/local/torque/bin:/usr/local/torque/sbin:/usr/share/Modules/bin:/bin:/usr/bin:/usr/local/sbin:/usr/sbin
+SIMD mode: ARM NEON, 4 floats per vector
+Experiment: vector storage vs 64-byte aligned storage
+n,serial_ms,neon_vector_ms,neon_aligned_ms,speedup_vector,speedup_aligned,check
+128,0.688,0.266,0.201,2.587,3.422,OK
+256,5.922,2.531,1.904,2.340,3.111,OK
+512,59.705,23.563,20.368,2.534,2.931,OK
+1024,514.177,208.793,201.763,2.463,2.548,OK
+
+Authorized users only. All activities may be monitored and reported.

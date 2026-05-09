@@ -1,0 +1,7 @@
+[1] 20:02:21 [SUCCESS] master_ubss3
+
+Authorized users only. All activities may be monitored and reported.
+
+Authorized users only. All activities may be monitored and reported.
+[1] 20:02:23 [SUCCESS] master_ubss3
+/var/spool/torque/mom_priv/jobs/14924.master_ubss1.SC: line 11: perf: command not found
